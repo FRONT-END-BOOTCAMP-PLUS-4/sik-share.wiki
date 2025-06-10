@@ -1,6 +1,7 @@
-[ERD diagram](https://app.diagrams.net/#G1PhX8xGdD6D-YiDv1h5jS-Ip_KD6itk4g#%7B%22pageId%22%3A%22LMwLkJqgxdFpeK5E9XrG%22%7D)
+[ERD diagram](https://drive.google.com/file/d/1PhX8xGdD6D-YiDv1h5jS-Ip_KD6itk4g/view?usp=sharing)
 
----
+## 나눔/같이장보기
+
 **ShareItemId**
 | id (int) | name (text) |
 |---|---|
@@ -9,6 +10,57 @@
 | 3 | 계란 |
 | 4 | 토마토 |
 | 5 | 양파 |
+
+<br/>
+
+**status**
+
+- 나눔
+
+| 상태값 (int) | 상태 |
+|---|---|
+| 0 | 진행 중 |
+| 1 | 예약 중 |
+| 2 | 완료 |
+
+- 같이 장보기
+
+| 상태값 (int) | 상태 |
+|---|---|
+| 0 | 진행 중 |
+| 1 | 완료 |
+
+<br/>
+
+## 후기
+
+**grade**
+
+| 상태값 (int) | 평가 |
+|---|---|
+| 0 | 별로 |
+| 1 | 좋아요 |
+| 2 | 최고 |
+
+<br/>
+
+**shortReviewOption**
+
+| 상태값 (int) | 상세 내용 |
+|---|---|
+| 1 | 나눔 재료가 신선해요 |
+| 2 | 시간 약속을 잘 지켜요 |
+| 3 | 친절하고 매너가 좋아요 |
+| 4 | 응답이 빨라요 |
+| 5 | 소통이 원활헤요 |
+
+<br/>
+
+- 후기 평점에 따른 나눔지수(`User.ShareScore`) 변화
+    - 최저 : -100 & 최고 : 100
+    - 별로 :  - 2
+    - 좋음 : + 1
+    - 최고 : + 2
 
 ---
 <br/>
