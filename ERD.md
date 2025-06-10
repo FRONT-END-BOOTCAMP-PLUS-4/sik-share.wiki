@@ -65,24 +65,5 @@
 <br/>
 
 ## 20240524 수정 사항
-
-### ~~[알림 테이블 구조 개선  → 알림 기능 제거??]~~
-
-1. ~~필드 추가~~
-    - ~~기존 알림 테이블 내 필드~~
-        - `~~userId` : 알림 수신자 id~~
-        - `~~content` : 알림 내용~~
-        - `~~isRead` : 읽음 여부~~
-    - ~~추가될 필드~~
-        - `~~type` : 알림 타입~~
-            - **~~APPLIED** : 신청 알림~~
-            - **~~REVIEW_WRITTEN** : 리뷰 작성 알림~~
-            - **~~EXPIRING_SOON** : 마감 임박 알림~~
-        - `~~senderId` : 알람 발신자 id (nullable)~~
-2. ~~출처 저장 (테이블 분리)~~
-    - ~~Notification을 다음과 같이 분리~~
-        - **~~ShareNotification~~**
-        - **~~GroupBuyNotification~~**
-    - ~~type enum도 각각 정의~~
-<br/>
+- 알람 기능 제거로 알람 테이블 삭제
 
