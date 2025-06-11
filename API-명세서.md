@@ -33,6 +33,9 @@
 ## 동네지도
 | 시스템 | 기능 | HTTP 메서드 | endpoint | 설명 |
 |:---:|----|---|-----|------|
+|동네 지도|클러스터 조회|`GET`|/api/map||
+||나눔 리스트 조회|`GET`|/api/map/share||
+||같이 장보기 리스트 조회|`GET`|/api/map/group-buy||
 
 <br />
 
@@ -44,7 +47,10 @@
 ||수정|`PATCH`|/api/shares/{shareId}||
 ||삭제|`DELETE`|/api/shares/{shareId}||
 ||수정 폼 데이터 조회|`GET`|/api/shares/{shareId}/edit||
+||전체 조회|`GET`|/api/shares/count||
+||참여하기|`POST`|/api/join||
 ||나눔 항목 조회|`GET`|/api/share-items||
+
 
 <br />
 
@@ -56,6 +62,8 @@
 ||수정|`PATCH`|/api/group-buys/{groupBuyId}||
 ||삭제|`DELETE`|/api/group-buys/{groupBuyId}||
 ||수정 폼 데이터 조회|`GET`|/api/group-buys/{groupBuyId}/edit||
+||전체 조회|`GET`|/api/shares/count||
+||참여하기|`POST`|/api/join||
 
 <br />
 
