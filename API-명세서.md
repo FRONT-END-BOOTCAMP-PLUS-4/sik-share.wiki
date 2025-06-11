@@ -21,6 +21,12 @@
 ## 채팅
 | 시스템 | 기능 | HTTP 메서드 | endpoint | 설명 |
 |:---:|----|---|-----|------|
+| 채팅 | 채팅방 목록 조회 | `GET` | /api/chat/list | |
+|     | 나눔 채팅방 메세지 불러오기 | `GET` | /api/chat/[chatId]/shares | `chatId`는 채팅방 번호 입니다 |
+|     | 나눔 예약 | `PATCH` | /api/chat/[chatId]/shares/confirm | |
+|     | 나눔 완료 | `PATCH` | /api/chat/[chatId]/shares/complete | |
+|     | 같이 장보기 채팅방 메세지 불러오기 | `GET` | /api/chat/[chatId]/together | `chatId`는 채팅방 번호 입니다 |
+|     | 같이 장보기 완료 | `PATCH` | /api/chat/[chatId]/together/complete | |
 
 <br/>
 
@@ -59,3 +65,11 @@
 |리뷰|등록|`POST`|/api/reviews||
 ||상대 회원 정보 조회|`GET`|/api/reviews/validate?<br/>shareId=${shareId}&writerId=${writerId}||
 ||한줄평 보기 조회|`GET`|/api/short-review-options||
+
+<br />
+
+## 나눔함
+| 시스템 | 기능 | HTTP 메서드 | endpoint | 설명 |
+|:---:|----|---|-----|------|
+| 나눔함 | 내 나눔 목록 가져오기 | `GET` | /api/share-box/[publicId] | `publicId` : 6자리 숫자 입니다.
+|      | 나눔 품목 상세 조회 | `GET` | /api/share-box/[publicId]/info | 바텀시트에 보여줄 데이터를 위한 엔드포인트 입니다. |
